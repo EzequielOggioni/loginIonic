@@ -1,0 +1,40 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Bienvenido</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-item>
+    <ion-label>
+      Nombre:
+    </ion-label>
+    <ion-input type="text" [(ngModel)]="nombre"> </ion-input>
+  </ion-item>
+  <ion-item>
+    <ion-label>
+      Contraseña:
+    </ion-label>
+    <ion-input type="password" [(ngModel)]="password">
+      <ion-input-password-toggle color="dark"> </ion-input-password-toggle>
+    </ion-input>
+  </ion-item>
+  <ion-item>
+    <ion-button (click)="loguear()">Ingresar</ion-button>
+  </ion-item>
+  <ion-item>
+    <ion-button (click)="entrar()">Loguear</ion-button>
+  </ion-item>
+<ion-item>
+    <ion-label>
+      categoria:
+    </ion-label>
+    <ion-input type="text" [(ngModel)]="categoria"> </ion-input>
+  </ion-item>
+  <ion-item>
+    <ion-button (click)="registrar()">registrar</ion-button>
+  </ion-item>
+</ion-content>
+<ion-footer>
+  <ion-chip>88</ion-chip>
+</ion-footer>
